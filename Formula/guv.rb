@@ -4,30 +4,30 @@
 class Guv < Formula
   desc "Guv daemon + CLI: durable Job/Effect engine for the app"
   homepage "https://github.com/familiar-ai/homebrew-tap"
-  version "0.3.43"
+  version "0.4.0"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/familiar-ai/homebrew-tap/releases/download/guv-v0.3.43/guv_Darwin_arm64.tar.gz"
-      sha256 "ae6fb91a6d950876b5d8cb6b3dabd770d3d7337ed2ade14ee6f64c2e601aadc6"
+      url "https://github.com/familiar-ai/homebrew-tap/releases/download/guv-v0.4.0/guv_Darwin_arm64.tar.gz"
+      sha256 "230b4705a8dc975fc9d04d2f17f98b444aa11e0edbf56614596e65966d7700e3"
     end
 
     on_intel do
-      url "https://github.com/familiar-ai/homebrew-tap/releases/download/guv-v0.3.43/guv_Darwin_x86_64.tar.gz"
-      sha256 "9271c85e1a734cdf9157f3a7ae515f550aeb0fa18042043fd91905ea99906ea3"
+      url "https://github.com/familiar-ai/homebrew-tap/releases/download/guv-v0.4.0/guv_Darwin_x86_64.tar.gz"
+      sha256 "b51c6475dfb1ec2919a319fe4d050a23441564d8feaede39b0987e0033c172db"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/familiar-ai/homebrew-tap/releases/download/guv-v0.3.43/guv_Linux_arm64.tar.gz"
-      sha256 "384ffefa15a2af22cc00d50f773dbf0aac98f9e566288876e80a6baabcc93893"
+      url "https://github.com/familiar-ai/homebrew-tap/releases/download/guv-v0.4.0/guv_Linux_arm64.tar.gz"
+      sha256 "4651d3358d4014bf909e81fc00ca4b4a19d39f0fdc9c5ff0410fbd718c6fb8d4"
     end
 
     on_intel do
-      url "https://github.com/familiar-ai/homebrew-tap/releases/download/guv-v0.3.43/guv_Linux_x86_64.tar.gz"
-      sha256 "86cb3e18d052ca76e65291ff279ffc5d7ec9c2acb14b26d7bc4f1d8ce7416827"
+      url "https://github.com/familiar-ai/homebrew-tap/releases/download/guv-v0.4.0/guv_Linux_x86_64.tar.gz"
+      sha256 "ade56952dcf15636649dce24928f15bd01fe2489baad48a923b6efed826e83c9"
     end
   end
 
